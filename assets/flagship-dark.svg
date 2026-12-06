@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="294" viewBox="0 0 900 294" role="img" aria-label="Flagship Repository: m0-line-tracing-car">
+  <style>
+    .sans { font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace; }
+  </style>
+  <rect x="1" y="1" width="898" height="292" rx="18" fill="#161b22" stroke="#2a323d" stroke-width="1"/>
+
+  <!-- Left Top Pills -->
+  <rect x="28" y="24" width="150" height="22" rx="11" fill="#172b33" stroke="#264a57" stroke-width="1"/>
+  <circle cx="40" cy="35" r="2.6" fill="#4eb0c4"/>
+  <text x="49" y="39" class="mono" font-size="9.2" font-weight="700" fill="#4eb0c4" letter-spacing="0.6">FLAGSHIP REPOSITORY</text>
+
+  <rect x="186" y="24" width="108" height="22" rx="11" fill="#1d232c" stroke="#303a47" stroke-width="1"/>
+  <text x="240" y="39" class="mono" font-size="9.2" fill="#86919e" text-anchor="middle">TI MSPM0G3507</text>
+
+  <!-- Title & Description -->
+  <text x="28" y="78" class="sans" font-size="25" font-weight="800" fill="#ede8df" letter-spacing="-0.4">m0-line-tracing-car</text>
+  <text x="28" y="100" class="sans" font-size="13" font-weight="700" fill="#4eb0c4">MSPM0G3507 八路循迹小车固件与硬件开源工程</text>
+
+  <text x="28" y="123" class="sans" font-size="11.2" fill="#b4bcc6">面向 TI MSPM0G3507 双电机底盘的开源软硬件仓库，整合八路灰度状态机、双轮编码器、</text>
+  <text x="28" y="141" class="sans" font-size="11.2" fill="#b4bcc6">ICM42688 IMU、SSD1306 OLED 调参菜单与嘉立创扩展板工程，配套静态校验与仿真页面。</text>
+
+  <!-- 6 Feature Cards -->
+  <rect x="28" y="162" width="158" height="36" rx="8" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <circle cx="39" cy="175" r="2.5" fill="#4eb0c4"/>
+  <text x="47" y="178" class="sans" font-size="10.2" font-weight="700" fill="#ede8df">八路循迹状态机</text>
+  <text x="47" y="191" class="mono" font-size="8.6" fill="#86919e">RUN / TRACK / TURN</text>  <rect x="194" y="162" width="158" height="36" rx="8" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <circle cx="205" cy="175" r="2.5" fill="#4eb0c4"/>
+  <text x="213" y="178" class="sans" font-size="10.2" font-weight="700" fill="#ede8df">双轮编码器闭环</text>
+  <text x="213" y="191" class="mono" font-size="8.6" fill="#86919e">里程标定与速度修正</text>  <rect x="360" y="162" width="158" height="36" rx="8" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <circle cx="371" cy="175" r="2.5" fill="#df8476"/>
+  <text x="379" y="178" class="sans" font-size="10.2" font-weight="700" fill="#ede8df">ICM42688 IMU</text>
+  <text x="379" y="191" class="mono" font-size="8.6" fill="#86919e">软件 SPI 姿态接入</text>  <rect x="28" y="206" width="158" height="36" rx="8" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <circle cx="39" cy="219" r="2.5" fill="#dfb060"/>
+  <text x="47" y="222" class="sans" font-size="10.2" font-weight="700" fill="#ede8df">20 kHz PWM 驱动</text>
+  <text x="47" y="235" class="mono" font-size="8.6" fill="#86919e">10 ms 主控制节拍</text>  <rect x="194" y="206" width="158" height="36" rx="8" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <circle cx="205" cy="219" r="2.5" fill="#4eb0c4"/>
+  <text x="213" y="222" class="sans" font-size="10.2" font-weight="700" fill="#ede8df">双驱动编译切换</text>
+  <text x="213" y="235" class="mono" font-size="8.6" fill="#86919e">TB6612 / DRV8701</text>  <rect x="360" y="206" width="158" height="36" rx="8" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <circle cx="371" cy="219" r="2.5" fill="#df8476"/>
+  <text x="379" y="222" class="sans" font-size="10.2" font-weight="700" fill="#ede8df">嘉立创扩展板</text>
+  <text x="379" y="235" class="mono" font-size="8.6" fill="#86919e">PCB + 验证与仿真</text>
+
+  <!-- Bottom CTA Pill + Meta -->
+  <rect x="28" y="250" width="156" height="28" rx="14" fill="#2c798a"/>
+  <text x="106" y="268" class="sans" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">前往查看开源仓库 →</text>
+  <text x="198" y="268" class="mono" font-size="9.2" fill="#86919e">C / EasyEDA Pro / PowerShell / Simulator</text>
+
+  <!-- Right White Architecture Panel -->
+  <rect x="544" y="20" width="330" height="254" rx="14" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <text x="560" y="44" class="mono" font-size="9.2" fill="#64707d" letter-spacing="0.9">## SIX-MODULE ARCHITECTURE</text>
+
+  <!-- Hexagon Radar -->
+  <polygon points="705.0,86.0 762.2,119.0 762.2,185.0 705.0,218.0 647.8,185.0 647.8,119.0" fill="none" stroke="#313b48" stroke-width="1"/>
+  <polygon points="705.0,109.0 742.2,130.5 742.2,173.5 705.0,195.0 667.8,173.5 667.8,130.5" fill="none" stroke="#313b48" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="705.0,128.0 725.8,140.0 725.8,164.0 705.0,176.0 684.2,164.0 684.2,140.0" fill="none" stroke="#313b48" stroke-width="1" opacity="0.7"/>
+  <line x1="705.0" y1="152.0" x2="705.0" y2="86.0" stroke="#313b48" stroke-width="1"/>
+  <line x1="705.0" y1="152.0" x2="762.2" y2="119.0" stroke="#313b48" stroke-width="1"/>
+  <line x1="705.0" y1="152.0" x2="762.2" y2="185.0" stroke="#313b48" stroke-width="1"/>
+  <line x1="705.0" y1="152.0" x2="705.0" y2="218.0" stroke="#313b48" stroke-width="1"/>
+  <line x1="705.0" y1="152.0" x2="647.8" y2="185.0" stroke="#313b48" stroke-width="1"/>
+  <line x1="705.0" y1="152.0" x2="647.8" y2="119.0" stroke="#313b48" stroke-width="1"/>
+  <polygon points="705.0,91.3 754.2,123.6 750.7,178.4 705.0,211.4 657.0,179.7 654.7,123.0" fill="#4eb0c4" fill-opacity="0.18" stroke="#4eb0c4" stroke-width="1.6"/>
+  <circle cx="705.0" cy="91.3" r="4.2" fill="#1d232c" stroke="#4eb0c4" stroke-width="2"/>
+  <circle cx="754.2" cy="123.6" r="4.2" fill="#1d232c" stroke="#4eb0c4" stroke-width="2"/>
+  <circle cx="750.7" cy="178.4" r="4.2" fill="#1d232c" stroke="#df8476" stroke-width="2"/>
+  <circle cx="705.0" cy="211.4" r="4.2" fill="#1d232c" stroke="#dfb060" stroke-width="2"/>
+  <circle cx="657.0" cy="179.7" r="4.2" fill="#1d232c" stroke="#4eb0c4" stroke-width="2"/>
+  <circle cx="654.7" cy="123.0" r="4.2" fill="#1d232c" stroke="#df8476" stroke-width="2"/>
+
+  <!-- Center Core Badge -->
+  <circle cx="705.0" cy="152.0" r="22" fill="#1d232c" stroke="#2a323d" stroke-width="1.2"/>
+  <text x="705.0" y="154.0" class="mono" font-size="12" font-weight="800" fill="#ede8df" text-anchor="middle">10ms</text>
+  <text x="705.0" y="165.0" class="mono" font-size="7.2" fill="#4eb0c4" text-anchor="middle">LOOP</text>
+  <text x="705.0" y="74.0" class="sans" font-size="10.2" font-weight="600" fill="#b4bcc6" text-anchor="middle">八路灰度循迹</text>
+  <text x="774.4" y="124.6" class="sans" font-size="10.2" font-weight="600" fill="#b4bcc6" text-anchor="start">编码器闭环</text>
+  <text x="774.4" y="186.7" class="sans" font-size="10.2" font-weight="600" fill="#b4bcc6" text-anchor="start">ICM42688 IMU</text>
+  <text x="705.0" y="236.0" class="sans" font-size="10.2" font-weight="600" fill="#b4bcc6" text-anchor="middle">双驱动 PWM</text>
+  <text x="635.6" y="186.7" class="sans" font-size="10.2" font-weight="600" fill="#b4bcc6" text-anchor="end">OLED 菜单</text>
+  <text x="635.6" y="124.6" class="sans" font-size="10.2" font-weight="600" fill="#b4bcc6" text-anchor="end">嘉立创 PCB</text>
+
+  <text x="705.0" y="260" class="mono" font-size="8.4" fill="#64707d" text-anchor="middle" letter-spacing="0.8">20KHZ PWM · STATIC VERIFIED · OPEN PCB</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-label="About 09-25">
+  <style>
+    .sans { font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace; }
+  </style>
+  <rect x="1" y="1" width="898" height="166" rx="18" fill="#161b22" stroke="#2a323d" stroke-width="1"/>
+
+  <!-- Left About Column -->
+  <text x="28" y="34" class="mono" font-size="9.5" fill="#64707d" letter-spacing="1.2">ABOUT ME</text>
+  <text x="28" y="60" class="sans" font-size="19" font-weight="800" fill="#ede8df">你好，我是 09-25</text>
+
+  <text x="28" y="84" class="sans" font-size="11.5" fill="#b4bcc6">长期实践在硬件与软件的交界处：底层围绕 MSPM0 / STM32 / ESP32-S3</text>
+  <text x="28" y="103" class="sans" font-size="11.5" fill="#b4bcc6">编写控制固件与 4 层 PCB；上层构建跨端课程表、本地 AI 账本与元器件</text>
+  <text x="28" y="122" class="sans" font-size="11.5" fill="#b4bcc6">库存工具，注重工程可验证性与日常实用体验。</text>
+
+  <!-- Two Domain Pills -->
+  <rect x="28" y="134" width="142" height="22" rx="11" fill="#172b33" stroke="#264a57" stroke-width="1"/>
+  <circle cx="40" cy="145" r="2.6" fill="#4eb0c4"/>
+  <text x="49" y="149" class="sans" font-size="10.2" font-weight="600" fill="#4eb0c4">嵌入式控制与 PCB</text>
+
+  <rect x="178" y="134" width="148" height="22" rx="11" fill="#301f1e" stroke="#543533" stroke-width="1"/>
+  <circle cx="190" cy="145" r="2.6" fill="#df8476"/>
+  <text x="199" y="149" class="sans" font-size="10.2" font-weight="600" fill="#df8476">本地优先与 AI 工具</text>
+
+  <!-- Right 3 Pillar Cards -->
+  <rect x="426" y="20" width="144" height="128" rx="12" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <rect x="440" y="34" width="12" height="12" rx="2.5" fill="none" stroke="#4eb0c4" stroke-width="1.4"/><rect x="444" y="38" width="4" height="4" rx="0.8" fill="#4eb0c4"/>
+  <text x="556" y="44" class="mono" font-size="9.5" fill="#64707d" text-anchor="end">01</text>
+  <text x="440" y="68" class="sans" font-size="13" font-weight="700" fill="#ede8df">软硬闭环</text>
+  <text x="440" y="90" class="sans" font-size="10.5" fill="#86919e">从 MCU 固件、位置 PID</text>
+  <text x="440" y="108" class="sans" font-size="10.5" fill="#86919e">到 4 层 PCB，完成软硬</text>
+  <text x="440" y="126" class="sans" font-size="10.5" fill="#86919e">件全链路实板联调。</text>  <rect x="582" y="20" width="144" height="128" rx="12" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <path d="M 596 38 L 602 35 L 608 38 L 602 41 Z" fill="none" stroke="#dfb060" stroke-width="1.3" stroke-linejoin="round"/><path d="M 596 42 L 602 45 L 608 42" fill="none" stroke="#dfb060" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="712" y="44" class="mono" font-size="9.5" fill="#64707d" text-anchor="end">02</text>
+  <text x="596" y="68" class="sans" font-size="13" font-weight="700" fill="#ede8df">本地优先</text>
+  <text x="596" y="90" class="sans" font-size="10.5" fill="#86919e">偏爱离线可用、零多余依</text>
+  <text x="596" y="108" class="sans" font-size="10.5" fill="#86919e">赖的跨端软件，数据留在</text>
+  <text x="596" y="126" class="sans" font-size="10.5" fill="#86919e">本地并支持可控同步。</text>  <rect x="738" y="20" width="144" height="128" rx="12" fill="#1d232c" stroke="#2f3845" stroke-width="1"/>
+  <path d="M 758 34 L 759.6 38.4 L 764 40 L 759.6 41.6 L 758 46 L 756.4 41.6 L 752 40 L 756.4 38.4 Z" fill="#df8476"/>
+  <text x="868" y="44" class="mono" font-size="9.5" fill="#64707d" text-anchor="end">03</text>
+  <text x="752" y="68" class="sans" font-size="13" font-weight="700" fill="#ede8df">受控 AI</text>
+  <text x="752" y="90" class="sans" font-size="10.5" fill="#86919e">用结构化协议与本地规则</text>
+  <text x="752" y="108" class="sans" font-size="10.5" fill="#86919e">回退接入大模型，让 AI</text>
+  <text x="752" y="126" class="sans" font-size="10.5" fill="#86919e">工具保持透明且可靠。</text>
+</svg>
