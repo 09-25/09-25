@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-label="09-25 — Embedded Control, Custom PCBs &amp; Local-First AI Tooling">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111720"/>
+      <stop offset="100%" stop-color="#0e151f"/>
+    </linearGradient>
+    <radialGradient id="glow-copper" cx="68%" cy="32%" r="34%">
+      <stop offset="0%" stop-color="#f0a04b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f0a04b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="88%" cy="74%" r="34%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bus-r" gradientUnits="userSpaceOnUse" x1="660" y1="101" x2="725" y2="101">
+      <stop offset="0%" stop-color="#f0a04b"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bus-l" gradientUnits="userSpaceOnUse" x1="726" y1="117" x2="661" y2="117">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f0a04b"/>
+    </linearGradient>
+    <pattern id="dots-dark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#8b949e" opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Base Card -->
+  <rect x="1" y="1" width="898" height="234" rx="14" fill="url(#bg-dark)" stroke="#26303d" stroke-width="1"/>
+  <rect x="2" y="2" width="896" height="232" rx="13" fill="url(#dots-dark)"/>
+  <rect x="2" y="2" width="896" height="232" rx="13" fill="url(#glow-copper)"/>
+  <rect x="2" y="2" width="896" height="232" rx="13" fill="url(#glow-cyan)"/>
+
+  <!-- Subtle Corner Fiducials -->
+  <g stroke="#303b4a" stroke-width="1" opacity="0.85">
+    <path d="M 16 14 L 22 14 M 19 11 L 19 17"/>
+    <path d="M 878 14 L 884 14 M 881 11 L 881 17"/>
+    <path d="M 16 222 L 22 222 M 19 219 L 19 225"/>
+    <path d="M 878 222 L 884 222 M 881 219 L 881 225"/>
+  </g>
+
+  <!-- Left Editorial Column -->
+  <!-- Status Pill -->
+  <rect x="42" y="34" width="276" height="26" rx="13" fill="#161f2b" stroke="#2a3748" stroke-width="1"/>
+  <circle cx="57" cy="47" r="3.4" fill="#34d399"/>
+  <circle cx="57" cy="47" r="3.4" fill="none" stroke="#34d399" stroke-width="1.2" opacity="0.6">
+    <animate attributeName="r" values="3.4;7.5;3.4" dur="3.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.65;0;0.65" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="69" y="51" class="mono" font-size="10.2" fill="#9fb0c3" letter-spacing="1.05">HARDWARE × LOCAL-FIRST SOFTWARE</text>
+
+  <!-- Handle + Tag -->
+  <text x="42" y="106" class="sans" font-size="44" font-weight="700" fill="#f0f6fc" letter-spacing="-1">09-25</text>
+  <line x1="184" y1="74" x2="184" y2="108" stroke="#303c4d" stroke-width="1.2"/>
+  <text x="198" y="88" class="mono" font-size="11" fill="#f0a04b" letter-spacing="1">EMBEDDED &amp; PCB</text>
+  <text x="198" y="104" class="mono" font-size="11" fill="#38bdf8" letter-spacing="1">APPS &amp; AI TOOLS</text>
+
+  <!-- Bilingual Subtitle -->
+  <text x="42" y="138" class="sans" font-size="14.8" font-weight="500" fill="#d2dce6">Embedded Control, Custom PCBs &amp; Local-First AI Tooling</text>
+  <text x="42" y="162" class="sans" font-size="13" fill="#8b9ab0">嵌入式运动控制 · 多层电路板设计 · 本地优先跨端应用与 AI 工具</text>
+
+  <!-- Capability Chips -->
+  <g class="mono" font-size="10.8" text-anchor="middle">
+    <rect x="42" y="184" width="96" height="24" rx="6" fill="#231c15" stroke="#5b3e21" stroke-width="1"/>
+    <text x="90" y="200" fill="#f4b36c">MCU / PID</text>
+
+    <rect x="146" y="184" width="106" height="24" rx="6" fill="#231c15" stroke="#5b3e21" stroke-width="1"/>
+    <text x="199" y="200" fill="#f4b36c">4-Layer PCB</text>
+
+    <rect x="260" y="184" width="114" height="24" rx="6" fill="#12212d" stroke="#224c69" stroke-width="1"/>
+    <text x="317" y="200" fill="#67cffc">Web / Android</text>
+
+    <rect x="382" y="184" width="118" height="24" rx="6" fill="#12212d" stroke="#224c69" stroke-width="1"/>
+    <text x="441" y="200" fill="#67cffc">Local-First AI</text>
+  </g>
+
+  <!-- Right Schematic Panel -->
+  <rect x="554" y="26" width="310" height="184" rx="10" fill="#0b1017" fill-opacity="0.82" stroke="#233040" stroke-width="1"/>
+
+  <!-- PCB Traces & Vias (Copper) -->
+  <g fill="none" stroke="#f0a04b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65">
+    <path d="M 606 74 L 606 60 L 593 47 L 578 47"/>
+    <path d="M 633 74 L 633 58 L 645 46 L 664 46"/>
+    <path d="M 590 117 L 577 117 L 570 124 L 570 154"/>
+    <path d="M 615 142 L 615 155 L 626 165 L 656 165"/>
+  </g>
+  <g fill="#0b1017" stroke="#f0a04b" stroke-width="1.4" opacity="0.85">
+    <circle cx="578" cy="47" r="2.8"/>
+    <circle cx="664" cy="46" r="2.8"/>
+    <circle cx="570" cy="154" r="2.8"/>
+    <circle cx="656" cy="165" r="2.8"/>
+  </g>
+
+  <!-- QFP MCU Package -->
+  <g stroke="#d89247" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+    <!-- Top pins -->
+    <line x1="606" y1="74" x2="606" y2="80"/>
+    <line x1="615" y1="74" x2="615" y2="80"/>
+    <line x1="624" y1="74" x2="624" y2="80"/>
+    <line x1="633" y1="74" x2="633" y2="80"/>
+    <line x1="642" y1="74" x2="642" y2="80"/>
+    <!-- Bottom pins -->
+    <line x1="606" y1="136" x2="606" y2="142"/>
+    <line x1="615" y1="136" x2="615" y2="142"/>
+    <line x1="624" y1="136" x2="624" y2="142"/>
+    <line x1="633" y1="136" x2="633" y2="142"/>
+    <line x1="642" y1="136" x2="642" y2="142"/>
+    <!-- Left pins -->
+    <line x1="590" y1="90" x2="596" y2="90"/>
+    <line x1="590" y1="99" x2="596" y2="99"/>
+    <line x1="590" y1="108" x2="596" y2="108"/>
+    <line x1="590" y1="117" x2="596" y2="117"/>
+    <line x1="590" y1="126" x2="596" y2="126"/>
+    <!-- Right pins -->
+    <line x1="652" y1="90" x2="658" y2="90"/>
+    <line x1="652" y1="99" x2="658" y2="99"/>
+    <line x1="652" y1="108" x2="658" y2="108"/>
+    <line x1="652" y1="117" x2="658" y2="117"/>
+    <line x1="652" y1="126" x2="658" y2="126"/>
+  </g>
+  <rect x="596" y="80" width="56" height="56" rx="5" fill="#151c26" stroke="#f0a04b" stroke-width="1.3"/>
+  <rect x="604" y="88" width="40" height="40" rx="3" fill="none" stroke="#f0a04b" stroke-width="0.8" stroke-dasharray="2.5 2.5" opacity="0.45"/>
+  <circle cx="603" cy="87" r="1.8" fill="#f0a04b"/>
+  <text x="624" y="106" class="mono" font-size="10.5" font-weight="700" fill="#f0f6fc" text-anchor="middle">MCU</text>
+  <text x="624" y="119" class="mono" font-size="8" fill="#f0a04b" text-anchor="middle">M0 / S3</text>
+  <text x="624" y="193" class="mono" font-size="8.4" fill="#8b9ab0" text-anchor="middle">20kHz PWM / 10ms</text>
+
+  <!-- Signal Bus Bridge -->
+  <line x1="660" y1="101" x2="725" y2="101" stroke="url(#bus-r)" stroke-width="1.4" opacity="0.85"/>
+  <path d="M 721 98 L 726 101 L 721 104" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="664" cy="101" r="2.2" fill="#38bdf8">
+    <animate attributeName="cx" values="662;722" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <line x1="726" y1="117" x2="661" y2="117" stroke="url(#bus-l)" stroke-width="1.4" opacity="0.7"/>
+  <path d="M 665 114 L 660 117 L 665 120" fill="none" stroke="#f0a04b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="722" cy="117" r="2.1" fill="#f0a04b">
+    <animate attributeName="cx" values="723;663" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="693" y="91" class="mono" font-size="8" fill="#8b9db2" text-anchor="middle">UART / OTG</text>
+  <text x="693" y="133" class="mono" font-size="8" fill="#8b9db2" text-anchor="middle">Wi-Fi / JSONL</text>
+
+  <!-- Right Software + PID Telemetry Card -->
+  <rect x="730" y="44" width="118" height="128" rx="8" fill="#121a24" stroke="#2c445c" stroke-width="1.2"/>
+  <circle cx="741" cy="54" r="2.1" fill="#465669"/>
+  <circle cx="749" cy="54" r="2.1" fill="#465669"/>
+  <circle cx="757" cy="54" r="2.1" fill="#465669"/>
+  <text x="839" y="57" class="mono" font-size="7.5" fill="#7fa8c9" text-anchor="end">LOCAL.APP</text>
+  <line x1="731" y1="63" x2="847" y2="63" stroke="#223142" stroke-width="1"/>
+
+  <!-- Damped PID Response Plot -->
+  <line x1="741" y1="110" x2="837" y2="110" stroke="#243447" stroke-width="0.9"/>
+  <line x1="741" y1="84" x2="837" y2="84" stroke="#38bdf8" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.45"/>
+  <path d="M 741 109 C 752 109, 756 75, 767 76 C 778 77, 782 88, 794 86 C 806 84, 818 84, 836 84" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="836" cy="84" r="2.4" fill="#38bdf8"/>
+  <text x="837" y="76" class="mono" font-size="7" fill="#68b7df" text-anchor="end">PID</text>
+
+  <!-- Local Structured Rows -->
+  <g>
+    <rect x="741" y="122" width="96" height="10" rx="2.5" fill="#182330"/>
+    <circle cx="747" cy="127" r="2" fill="#34d399"/>
+    <rect x="754" y="125.5" width="44" height="3" rx="1.5" fill="#5e7691"/>
+    <rect x="815" y="125.5" width="17" height="3" rx="1.5" fill="#38bdf8" opacity="0.8"/>
+
+    <rect x="741" y="137" width="96" height="10" rx="2.5" fill="#182330"/>
+    <circle cx="747" cy="142" r="2" fill="#38bdf8"/>
+    <rect x="754" y="140.5" width="54" height="3" rx="1.5" fill="#5e7691"/>
+    <rect x="819" y="140.5" width="13" height="3" rx="1.5" fill="#f0a04b" opacity="0.85"/>
+
+    <rect x="741" y="152" width="96" height="10" rx="2.5" fill="#182330"/>
+    <circle cx="747" cy="157" r="2" fill="#f0a04b"/>
+    <rect x="754" y="155.5" width="38" height="3" rx="1.5" fill="#5e7691"/>
+    <rect x="807" y="155.5" width="25" height="3" rx="1.5" fill="#34d399" opacity="0.75"/>
+  </g>
+
+  <text x="789" y="193" class="mono" font-size="8.4" fill="#8b9ab0" text-anchor="middle">SQLite / PWA / APK</text>
+</svg>
